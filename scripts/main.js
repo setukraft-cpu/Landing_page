@@ -442,11 +442,10 @@ function initProjectsBook() {
     'Chapter 01 — Sahyadri Retreat & Banquets (Hospitality Demo)',
     'Chapter 02 — Utsav Event Concierge (Events Demo)',
     'Chapter 03 — LaunchPad Client & Mobile Portal (Startups Demo)',
-    'Chapter 04 — PulseOps Reporting Hub (Analytics Demo)',
-    'Closing Chapter — Write the next chapter with Setukraft'
+    'Chapter 04 — PulseOps Reporting Hub (Analytics Demo)'
   ];
 
-  const sheetCount = sheets.length; // 5 sheets: Cover (0) + 4 Chapters (1..4)
+  const sheetCount = sheets.length; // 4 sheets: Cover (0) + Chapters 01..03 turning (1..3) -> Ch 04 open spread
 
   const scrubBook = () => {
     if (prefersReducedMotion()) {

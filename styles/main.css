@@ -2136,7 +2136,7 @@
 
   @media (prefers-reduced-motion: no-preference) {
     .book-scroll-track {
-      min-block-size: 620dvh;
+      min-block-size: 520dvh;
     }
 
     .book-pin-stage {
