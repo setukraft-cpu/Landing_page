@@ -2,63 +2,63 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://setukraft.com/</loc>
+    <loc>https://setukraft.in/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://setukraft.com/assets/og-image.jpg</image:loc>
+      <image:loc>https://setukraft.in/assets/og-image.jpg</image:loc>
       <image:title>Setukraft — Build. Automate. Grow.</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://setukraft.com/assets/project-hospitality.jpg</image:loc>
+      <image:loc>https://setukraft.in/assets/project-hospitality.jpg</image:loc>
       <image:title>Sahyadri Retreat &amp; Banquets — Hospitality Booking Portal</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://setukraft.com/assets/project-events.jpg</image:loc>
+      <image:loc>https://setukraft.in/assets/project-events.jpg</image:loc>
       <image:title>Utsav Event Concierge — AI Chatbot &amp; QR Check-in</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://setukraft.com/assets/project-portal.jpg</image:loc>
+      <image:loc>https://setukraft.in/assets/project-portal.jpg</image:loc>
       <image:title>LaunchPad Client &amp; Mobile Portal</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://setukraft.com/assets/project-analytics.jpg</image:loc>
+      <image:loc>https://setukraft.in/assets/project-analytics.jpg</image:loc>
       <image:title>PulseOps Reporting Hub — BI Analytics Dashboard</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://setukraft.com/services/web-applications</loc>
+    <loc>https://setukraft.in/services/web-applications</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://setukraft.com/services/ai-chatbots</loc>
+    <loc>https://setukraft.in/services/ai-chatbots</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://setukraft.com/services/data-analytics</loc>
+    <loc>https://setukraft.in/services/data-analytics</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://setukraft.com/solutions/hospitality</loc>
+    <loc>https://setukraft.in/solutions/hospitality</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://setukraft.com/solutions/events</loc>
+    <loc>https://setukraft.in/solutions/events</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://setukraft.com/solutions/startups</loc>
+    <loc>https://setukraft.in/solutions/startups</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
