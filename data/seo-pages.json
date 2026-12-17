@@ -1,0 +1,193 @@
+{
+  "siteUrl": "https://setukraft.com",
+  "homeLastmod": "2026-12-16",
+  "pages": [
+    {
+      "path": "/services/web-applications",
+      "lastmod": "2026-12-16",
+      "changefreq": "weekly",
+      "priority": "0.9",
+      "category": "Service Guide · Engineering",
+      "label": "Web & Mobile Portals",
+      "title": "Web Applications & Mobile Client Portals | Setukraft — Pune, India",
+      "description": "Custom websites, React web apps, multi-tenant client portals, and mobile staff apps engineered by Setukraft. Contact setukraft@gmail.com.",
+      "keywords": "Setukraft web applications, custom client portals Pune, mobile staff portals, booking platform development, API integrations",
+      "h1": "Custom web applications and mobile client portals engineered for speed.",
+      "lead": "Replace disconnected spreadsheets and manual email threads with fast, SEO-structured web apps, client portals, and mobile companions.",
+      "serviceValue": "Web & software",
+      "image": "/assets/project-portal",
+      "imageAlt": "Desktop monitor and tablet showing a dark-navy and cobalt SaaS client portal",
+      "highlights": [
+        "SEO-structured marketing sites & booking engines",
+        "Custom web apps & multi-tenant client portals",
+        "Mobile staff check-in & task companions",
+        "Razorpay, Stripe, calendar & CRM API integrations"
+      ],
+      "steps": [
+        "Map current intake, booking, and approval workflows before picking tools",
+        "Architect accessible mobile-ready portal views with clean performance budgets",
+        "Connect external billing, webhook, and notification integrations reliably"
+      ],
+      "faq": {
+        "q": "How quickly can Setukraft ship a first client portal milestone?",
+        "a": "After scoping your daily workflow, Setukraft typically ships a first working portal milestone within 3 to 5 weeks and expands modules incrementally."
+      }
+    },
+    {
+      "path": "/services/ai-chatbots",
+      "lastmod": "2026-12-16",
+      "changefreq": "weekly",
+      "priority": "0.9",
+      "category": "Service Guide · Conversational AI",
+      "label": "AI & WhatsApp Chatbots",
+      "title": "AI Chatbots & WhatsApp Workflow Automation | Setukraft",
+      "description": "24/7 website & WhatsApp AI chatbots, lead triage, booking calendar sync, and invoice automation with human handoff. Write to setukraft@gmail.com.",
+      "keywords": "AI chatbots Pune, WhatsApp Cloud API bot, workflow automation agency, lead routing chatbot, invoice automation Setukraft",
+      "h1": "24/7 website and WhatsApp AI chatbots connected to your live operations.",
+      "lead": "Capture customer inquiries automatically, check calendar availability or CRM records in real time, and escalate cleanly to your team.",
+      "serviceValue": "AI & automation",
+      "image": "/assets/project-events",
+      "imageAlt": "Smartphone displaying AI concierge chat and QR pass beside an event badge",
+      "highlights": [
+        "Website & WhatsApp Cloud API inquiry triage",
+        "Automated quote calculation & availability checks",
+        "CRM, spreadsheet & calendar two-way sync",
+        "Strict human escalation & fallback guardrails"
+      ],
+      "steps": [
+        "Audit repeated customer questions, quote rules, and booking bottlenecks",
+        "Design structured bot flows paired with natural AI inquiry parsing",
+        "Wire webhooks directly to WhatsApp, CRM portals, and team notifications"
+      ],
+      "faq": {
+        "q": "Can Setukraft connect a WhatsApp chatbot to our booking sheet or CRM?",
+        "a": "Yes. Inquiries captured on web or WhatsApp are parsed structurally and synced live with calendars, HubSpot/Notion, spreadsheets, and coordinator alerts."
+      }
+    },
+    {
+      "path": "/services/data-analytics",
+      "lastmod": "2026-12-16",
+      "changefreq": "weekly",
+      "priority": "0.9",
+      "category": "Service Guide · Analytics & BI",
+      "label": "BI Dashboards & Reporting",
+      "labelShort": "BI Dashboards",
+      "title": "Data Analytics & Executive BI Dashboards | Setukraft",
+      "description": "Consolidate bookings, POS logs, and spreadsheets into automated daily digests and live executive KPI dashboards with Setukraft.",
+      "keywords": "business intelligence dashboards, reporting automation, executive KPI hub, multi-source spreadsheet sync, Setukraft analytics",
+      "h1": "Live BI dashboards and automated digests without spreadsheet chaos.",
+      "lead": "Pull scattered sales, occupancy, invoicing, and marketing pipeline records into daily executive views your decision-makers trust.",
+      "serviceValue": "Data & analytics",
+      "image": "/assets/project-analytics",
+      "imageAlt": "Frameless desktop display showing a cobalt and white business intelligence dashboard",
+      "highlights": [
+        "Executive revenue, margin & pipeline dashboards",
+        "Automated morning WhatsApp & email KPI summaries",
+        "Multi-source POS, booking & spreadsheet consolidation",
+        "Role-based views tailored for founders and operators"
+      ],
+      "steps": [
+        "Inventory disconnected spreadsheets, POS exports, and billing tables",
+        "Build automated normalization pipelines with validation checks",
+        "Deliver interactive BI dashboards plus scheduled weekly executive digests"
+      ],
+      "faq": {
+        "q": "Do we need to replace our existing billing or POS software first?",
+        "a": "No. Setukraft extracts and normalizes data from your existing spreadsheets, booking calendars, and POS exports without disrupting daily operations."
+      }
+    },
+    {
+      "path": "/solutions/hospitality",
+      "lastmod": "2026-12-16",
+      "changefreq": "monthly",
+      "priority": "0.85",
+      "category": "Industry Blueprint · Hospitality",
+      "label": "Hospitality Booking Portals",
+      "title": "Hospitality Booking Portals & Banquet Quote Automation | Setukraft",
+      "description": "Mobile-ready hall availability portals, automated banquet package quotes, and WhatsApp concierge workflows for hotels and venues.",
+      "keywords": "hospitality software Pune, banquet booking portal, hotel availability system, WhatsApp venue concierge bot",
+      "h1": "Banquet and venue booking portals paired with instant WhatsApp concierge.",
+      "lead": "Stop losing event leads to slow manual callbacks—let prospective guests view live hall slots, inspect packages, and request instant quotes.",
+      "serviceValue": "Web & software",
+      "image": "/assets/project-hospitality",
+      "imageAlt": "Laptop displaying the hospitality and banquet booking portal demo",
+      "highlights": [
+        "Live banquet hall, lawn & room date availability",
+        "Instant guest-count package & menu quote drafts",
+        "WhatsApp AI follow-ups & coordinator handoff",
+        "Unified occupancy & booking revenue dashboard"
+      ],
+      "steps": [
+        "Map room/hall pricing tiers, blackout dates, and inquiry channels",
+        "Launch mobile-ready availability portal + WhatsApp quote intake",
+        "Sync confirmed bookings directly into daily occupancy dashboards"
+      ],
+      "faq": {
+        "q": "Can hospitality staff check and update availability from mobile?",
+        "a": "Yes. Coordinators receive clean mobile-first portal access to hold dates, send digital quotes, and update statuses on the floor."
+      }
+    },
+    {
+      "path": "/solutions/events",
+      "lastmod": "2026-12-16",
+      "changefreq": "monthly",
+      "priority": "0.85",
+      "category": "Industry Blueprint · Events",
+      "label": "Event Concierge & QR Pass",
+      "title": "Event Concierge Bots & QR Check-In Systems | Setukraft",
+      "description": "Automated event attendee QR passes, schedule reminders, and live organizer attendance dashboards built by Setukraft.",
+      "keywords": "event check-in QR software, event WhatsApp concierge bot, organizer attendance portal, Setukraft events",
+      "h1": "Seamless event QR passes, attendee WhatsApp concierge, and live check-ins.",
+      "lead": "Eliminate registration desk queues and repeated attendee questions with automated WhatsApp schedule assistants and instant QR scanning.",
+      "serviceValue": "AI & automation",
+      "image": "/assets/project-events",
+      "imageAlt": "Smartphone displaying AI Event Concierge chat and QR entry pass beside an event badge",
+      "highlights": [
+        "Instant QR entry pass generation & WhatsApp delivery",
+        "24/7 AI concierge for schedules, venues & speaker FAQs",
+        "Mobile check-in companion for gate volunteers",
+        "Real-time organizer attendance & session telemetry"
+      ],
+      "steps": [
+        "Connect attendee registration lists with automated pass dispatch",
+        "Train the event concierge bot on schedules, maps, and speaker info",
+        "Deploy zero-latency mobile QR check-in synced to organizer views"
+      ],
+      "faq": {
+        "q": "Does QR check-in work reliably for on-site event staff phones?",
+        "a": "Yes. Staff use a lightweight mobile browser check-in view that scans passes fast and syncs attendance totals in real time."
+      }
+    },
+    {
+      "path": "/solutions/startups",
+      "lastmod": "2026-12-16",
+      "changefreq": "monthly",
+      "priority": "0.85",
+      "category": "Industry Blueprint · Startups",
+      "label": "Startup SaaS & Client Portals",
+      "title": "Startup SaaS Portals & Automated Operations | Setukraft",
+      "description": "Client milestone portals, mobile companions, billing sync, and automated pipeline dashboards engineered for growing startups.",
+      "keywords": "startup web portal development, SaaS client portal, operational workflow automation, Setukraft Pune",
+      "h1": "Multi-tenant startup portals and operational workflows built to scale.",
+      "lead": "Move fast from manual onboarding spreadsheets to structured client workspaces, automated billing alerts, and clean growth dashboards.",
+      "serviceValue": "Web & software",
+      "image": "/assets/project-portal",
+      "imageAlt": "Desktop monitor and tablet showing a dark-navy and cobalt SaaS client portal",
+      "highlights": [
+        "Role-based client workspaces & milestone tracking",
+        "Automated onboarding checklists & invoice triggers",
+        "Mobile companion alerts for approvals & updates",
+        "Founder KPI dashboards unifying sales & delivery"
+      ],
+      "steps": [
+        "Identify manual onboarding and support handoffs slowing down growth",
+        "Build modular web portal architecture with clean API webhooks",
+        "Automate recurring notifications and surface clear retention metrics"
+      ],
+      "faq": {
+        "q": "Can we start with an MVP portal and add AI automation later?",
+        "a": "Yes. Every Setukraft portal is built with clean API boundaries so AI bots, billing automations, and BI dashboards plug in cleanly."
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "setukraft-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Setukraft — Build. Automate. Grow. Spatial UI & SEO-optimized landing page",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node build.mjs",
+    "preview": "node server.mjs --dist"
+  }
+}

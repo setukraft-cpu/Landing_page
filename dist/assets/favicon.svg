@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sk-top" x1="16" y1="8" x2="48" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9AE9FF"/>
+      <stop offset="55%" stop-color="#41ADFF"/>
+      <stop offset="100%" stop-color="#0653ED"/>
+    </linearGradient>
+    <linearGradient id="sk-mid" x1="14" y1="22" x2="50" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#41ADFF"/>
+      <stop offset="50%" stop-color="#0653ED"/>
+      <stop offset="100%" stop-color="#0040EB"/>
+    </linearGradient>
+    <linearGradient id="sk-bot" x1="16" y1="32" x2="48" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0653ED"/>
+      <stop offset="65%" stop-color="#41ADFF"/>
+      <stop offset="100%" stop-color="#9AE9FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#030A1D"/>
+  <circle cx="32" cy="32" r="26" stroke="#9AE9FF" stroke-opacity="0.18" stroke-width="1"/>
+  <circle cx="32" cy="32" r="22" stroke="#41ADFF" stroke-opacity="0.24" stroke-width="1"/>
+  <!-- Sculpted Setukraft Blue Glass S -->
+  <path d="M32 9L51 20V28.5L42.5 33.4V24.9L32 18.8L21.5 24.9L13 20L32 9Z" fill="url(#sk-top)"/>
+  <path d="M32 9L51 20L42.5 24.9L32 18.8V9Z" fill="#9AE9FF" fill-opacity="0.58"/>
+  <path d="M13 20L21.5 24.9L51 42V33.5L13 20Z" fill="#0040EB" fill-opacity="0.45"/>
+  <path d="M13 20L21.5 24.9L51 42L42.5 46.9L13 29.8V20Z" fill="url(#sk-mid)"/>
+  <path d="M13 20L21.5 24.9L46 39L13 25V20Z" fill="#FFFFFF" fill-opacity="0.26"/>
+  <path d="M32 55L13 44V35.5L21.5 30.6V39.1L32 45.2L42.5 39.1L51 44L32 55Z" fill="url(#sk-bot)"/>
+  <path d="M32 55L51 44L42.5 39.1L32 45.2V55Z" fill="#0040EB" fill-opacity="0.72"/>
+</svg>

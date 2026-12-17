@@ -1,0 +1,17 @@
+{
+  "name": "Setukraft — Build. Automate. Grow.",
+  "short_name": "Setukraft",
+  "description": "AI, software, and digital solutions. Based in Pune, Maharashtra, India.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#030A1D",
+  "theme_color": "#030A1D",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

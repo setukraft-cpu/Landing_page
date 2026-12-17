@@ -1,0 +1,3 @@
+# Build release archives (stored in zips/)
+zips/
+*.zip
